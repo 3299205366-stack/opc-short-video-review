@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">OPC Short Video Review</title>
+  <desc id="desc">A short-video play card with an analytics curve and review check mark.</desc>
+  <defs>
+    <linearGradient id="bg" x1="72" y1="64" x2="440" y2="448" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="146" y1="356" x2="390" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22C55E"/>
+      <stop offset="1" stop-color="#60A5FA"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="116" y="116" width="280" height="208" rx="42" fill="#F8FAFC" opacity="0.96"/>
+  <path d="M235 179c0-12 13-20 24-14l73 43c11 7 11 23 0 30l-73 43c-11 6-24-2-24-14v-88z" fill="#111827"/>
+  <path d="M126 372c48-56 94-62 136-19 44 45 89 35 126-45" fill="none" stroke="url(#accent)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="388" cy="308" r="25" fill="#22C55E"/>
+  <path d="M374 308l10 10 20-24" fill="none" stroke="#F8FAFC" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="164" y="350" width="42" height="18" rx="9" fill="#F8FAFC" opacity="0.9"/>
+  <rect x="218" y="386" width="84" height="18" rx="9" fill="#F8FAFC" opacity="0.9"/>
+  <rect x="314" y="366" width="58" height="18" rx="9" fill="#F8FAFC" opacity="0.9"/>
+</svg>

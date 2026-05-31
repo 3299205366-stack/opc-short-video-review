@@ -1,0 +1,7 @@
+interface:
+  display_name: "OPC Short Video Review"
+  short_description: "Audit scripts, test variants, review data"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#2563EB"
+  default_prompt: "Use $opc-short-video-review to audit this short-video script or compare variants, then give concrete rewrites and a publish test."
